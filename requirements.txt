@@ -1,0 +1,6 @@
+duckduckgo-search
+langchain_core
+langgraph
+langchain
+langchain_community
+langchain-groq

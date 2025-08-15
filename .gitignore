@@ -1,0 +1,16 @@
+# Entorno virtual
+.venv/
+
+# Archivos de Python compilados
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Configuraciones de IDE
+.idea/
+.vscode/
+
+# Archivos de credenciales o secretos
+**/credentials.json
+
+# Logs
